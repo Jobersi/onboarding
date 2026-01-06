@@ -1,0 +1,39 @@
+{
+  "info": {
+    "_postman_id": "c6a5b6d5-1234-4567-890a-bcdef0123456",
+    "name": "Onboarding API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Upload CV",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": []
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3210/cv/upload",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3210",
+          "path": [
+            "cv",
+            "upload"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
